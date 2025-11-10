@@ -1,0 +1,54 @@
+nombre_producto: Vida Máxima Plus
+fecha_creacion: 2025-09-04
+descripcion: Vida Máxima Plus es una solución integral diseñada para brindar seguridad y tranquilidad en todas las etapas de la vida. Combina una cobertura en caso de fallecimiento con protecciones adicionales contra una amplia gama de enfermedades graves.
+
+caracteristicas:
+  - edad_admision: 18 a 60 años
+  - terminacion_seguro: Al cumplir los 80 años.
+  - clausula_disputabilidad: 18 meses
+  - periodo_espera: 6 meses, sólo para cobertura de cáncer.
+  - requisitos_medicos_financieros: Según tabla (por acumulación con otros planes).
+
+planes:
+  - opcion: 1
+    suma_asegurada: B/.15,000
+  - opcion: 2
+    suma_asegurada: B/.30,000
+  - opcion: 3
+    suma_asegurada: B/.45,000
+  - opcion: 4
+    suma_asegurada: B/.60,000
+  - opcion: 5
+    suma_asegurada: B/.75,000
+  - opcion: 6
+    suma_asegurada: B/.90,000
+
+cobertura_principal:
+  descripcion: La cobertura del seguro se aplicará una sola vez, activándose al ocurrir el primer evento cubierto, ya sea muerte o diagnóstico de una enfermedad grave.
+  tipos:
+    - nombre: Muerte por Cualquier Causa
+      detalle: Garantiza un beneficio completo en caso de fallecimiento por cualquier causa, una vez superado el período de exclusión por suicidio.
+    - nombre: Enfermedades Graves
+      detalle: Proporciona un pago en vida que puede ser utilizado para cubrir tratamientos médicos, gastos diarios y otros costos asociados.
+      enfermedades_cubiertas:
+        - Cáncer
+        - Infarto
+        - Cirugía Bypass
+        - Cirugía de Válvula Cardíaca
+        - Cirugía de la Aorta
+        - Ceguera
+        - Insuficiencia Renal
+        - Trasplante de Órganos Principales
+        - Accidente Cerebrovascular
+        - Esclerosis Múltiple
+        - Enfermedad de Parkinson
+        - Parálisis
+
+exclusiones:
+  - Suicidio y Automutilación: Cubierto después de un año de la contratación.
+  - Actos Delictivos y Peligrosos
+  - Enfermedades Preexistentes no declaradas
+  - Fuerzas Armadas y Funciones Policiales
+  - Cánceres Menores (carcinoma in situ, ciertos cánceres de piel)
+  - Cirugías Menores (procedimientos no invasivos)
+  - Accidentes Cerebrovasculares Menores (ataques isquémicos transitorios)

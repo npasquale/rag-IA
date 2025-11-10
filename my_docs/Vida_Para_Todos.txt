@@ -1,0 +1,53 @@
+nombre_producto: Vida Para Todos
+fecha_creacion: 2025-09-04
+descripcion: Vida para Todos es más que una póliza de seguro; es una oportunidad única para proporcionar la seguridad y tranquilidad que todos buscan.
+
+caracteristicas:
+  - edad_admision: 18 a 65 años
+  - edad_maxima_cobertura: 80 años
+  - requisitos_medicos: Sin requisito de examen médico.
+
+coberturas:
+  - titulo: Muerte por Cualquier Causa
+    descripcion: Protección completa ante fallecimiento por accidente o enfermedad.
+  - titulo: Adelanto por Incapacidad Total y Permanente por Accidente
+    descripcion: Otorga un adelanto equivalente al 10% de la suma asegurada. La incapacidad debe ser reconocida y mantenerse de forma continua durante al menos seis (6) meses consecutivos.
+
+planes:
+  - opcion: 1
+    temporalidad: 20 años
+    suma_asegurada: B/.30,000
+  - opcion: 2
+    temporalidad: 20 años
+    suma_asegurada: B/.50,000
+  - opcion: 3
+    temporalidad: 20 años
+    suma_asegurada: B/.75,000
+  - opcion: 4
+    temporalidad: 30 años
+    suma_asegurada: B/.10,000
+  - opcion: 5
+    temporalidad: 30 años
+    suma_asegurada: B/.20,000
+  - opcion: 6
+    temporalidad: 30 años
+    suma_asegurada: B/.75,000
+
+asistencias:
+  - tipo: Orientación Nutricional Telefónica
+    limites: Hasta 5 consultas durante la vigencia de la póliza.
+    servicios:
+      - Alimentos para fortalecer sistema inmune.
+      - Recomendaciones nutricionales para el asegurado y su familia.
+      - Consejos para mejorar la alimentación de hijos.
+      - Guía para establecer hábitos alimenticios.
+      - Asesoría en casos de diabetes, hipertensión y colon irritable.
+  - tipo: Orientación Psicológica Telefónica
+    limites: Hasta 5 consultas durante la vigencia de la póliza.
+    duracion: Cada sesión tendrá una duración de entre 30 y 45 minutos.
+    servicios:
+      - Evaluaciones o valoraciones psicológicas.
+      - Orientación telefónica o virtual con técnicas cognitivas y psicoterapéuticas.
+  - tipo: Cuidados Médicos
+    limites: Hasta 5 días de asistencia en domicilio u hospitalización (máximo 8 horas continuas por día). Máximo de 3 eventos.
+    servicios: Apoyo durante la convalecencia, asegurando cuidado en alimentación, higiene, estimulación y compañía.

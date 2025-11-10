@@ -1,0 +1,90 @@
+nombre_producto: Plan Vida Integral
+fecha_creacion: 2025-09-04
+descripcion: Un seguro con devolución de primas. Este innovador plan combina la seguridad de un seguro de vida con el atractivo único de la devolución de primas al finalizar el período. Ideal para clientes que valoran la estabilidad financiera y la protección de sus seres queridos.
+
+caracteristicas:
+  - edad_elegibilidad: 18 a 66 años
+  - terminacion_seguro: Al cumplir los 72 años, al fallecimiento del asegurado o al finalizar el período de vigencia.
+  - clausula_disputabilidad: Vigencia de 18 meses para revisar posibles inconsistencias en la declaración del cliente.
+
+cliente_ideal:
+  edad: 30 a 50 años
+  hijos: Sí
+  edad_hijos: menor de edad
+  ingresos_anuales:
+    - nivel: Medios
+      rango: Desde B/.12,000.00 hasta B/.29,999.00
+    - nivel: Altos
+      rango: Mayor a B/.29,999.00
+  ocupacion:
+    - Profesionales asalariados
+    - Independientes
+  importancia:
+    - Aquellos que buscan proteger su patrimonio y el futuro de su familia.
+    - Valora la estabilidad financiera a largo plazo y el respaldo económico confiable.
+
+coberturas:
+  - Muerte por Cualquier Causa: Protección completa ante fallecimiento por accidente o enfermedad.
+  - Exoneración de Pago de Prima: Si el asegurado sufre una incapacidad total y permanente, SURA cubrirá el 100% de las primas restantes.
+  - Devolución de Primas: Si el asegurado mantiene su póliza vigente durante 6 años y no presenta reclamos, recibirá la devolución de un porcentaje de las primas pagadas.
+
+asistencias:
+  - tipo: Orientación Médica
+    descripcion: Acceso a atención médica con costo preferencial.
+    nota: Disponible para el asegurado y/o dependientes (titular, cónyuge, hijos (hasta 3), padres y suegros).
+  - tipo: Emergencia Odontológica
+    descripcion: Atención inmediata en casos de dolor, inflamación o hemorragia.
+    nota: Disponible para el asegurado.
+  - tipo: Asistencia Médica y Ambulancia 24/7
+    descripcion: Servicio de emergencia sin límite de llamadas en todo Panamá.
+    nota: Disponible para el asegurado.
+
+planes:
+  - opcion: 1
+    suma_asegurada: B/.25,000.00
+    primas_por_edad:
+      - rango: 18-25 años
+        mensual: B/.5.90
+        anual: B/.64.22
+      - rango: 26-35 años
+        mensual: B/.6.15
+        anual: B/.66.94
+      - rango: 36-45 años
+        mensual: B/.10.05
+        anual: B/.109.39
+      - rango: 46-50 años
+        mensual: B/.18.40
+        anual: B/.200.27
+      - rango: 51-55 años
+        mensual: B/.29.40
+        anual: B/.320.00
+      - rango: 56-60 años
+        mensual: B/.47.55
+        anual: B/.517.55
+      - rango: 61-66 años
+        mensual: B/.78.50
+        anual: B/.854.42
+  - opcion: 2
+    suma_asegurada: B/.50,000.00
+    primas_por_edad:
+      - rango: 18-25 años
+        mensual: B/.10.95
+        anual: B/.119.18
+      - rango: 26-35 años
+        mensual: B/.11.40
+        anual: B/.124.08
+      - rango: 36-45 años
+        mensual: B/.19.20
+        anual: B/.208.98
+      - rango: 46-50 años
+        mensual: B/.35.90
+        anual: B/.390.75
+      - rango: 51-55 años
+        mensual: B/.57.90
+        anual: B/.630.20
+      - rango: 56-60 años
+        mensual: B/.94.25
+        anual: B/.1,025.85
+      - rango: 61-66 años
+        mensual: B/.156.10
+        anual: B/.1,699.05

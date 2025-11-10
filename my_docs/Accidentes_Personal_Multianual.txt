@@ -1,0 +1,116 @@
+nombre_producto: Accidentes Personales Multianual
+fecha_creacion: 2025-09-04
+descripcion: Protección integral para tus clientes, cuando más la necesitan. Garantiza a tus clientes la tranquilidad de estar protegidos en caso de fallecimiento por accidente. Esta cobertura asegura una indemnización para los beneficiarios en caso de un fallecimiento accidental definido como cualquier evento externo e inesperado que cause lesiones graves y confirmables médicamente.
+
+caracteristicas:
+  - vigencia: Sujeta a la duración del crédito, con opciones de 1, 2, 3 o 4 años.
+  - edad_admision: 18 a 64 años
+  - edad_cancelacion: 70 años
+  - examenes_medicos: No se requiere examen médico
+  - proteccion: Cobertura 24 horas, 365 días al año, en cualquier parte del mundo.
+
+coberturas:
+  - titulo: Muerte Accidental
+    descripcion: Los beneficiarios recibirán una indemnización en caso de fallecimiento del asegurado debido a un accidente.
+  - titulo: Adelanto por Incapacidad total y permanente por accidente
+    descripcion: La incapacidad debe ser oficialmente reconocida y persistir de manera continua durante al menos 6 meses.
+    tabla_itp:
+      - condicion: Parálisis completa (4 extremidades)
+        pago: 100% de la suma asegurada
+      - condicion: Fractura incurable de la columna vertebral
+        pago: 100% de la suma asegurada
+      - condicion: Enajenación mental total e irreversible
+        pago: 100% de la suma asegurada
+      - condicion: Ceguera absoluta
+        pago: 100% de la suma asegurada
+      - condicion: Pérdida completa de las dos manos, de los dos pies o de 1 mano y de 1 pie
+        pago: 100% de la suma asegurada
+  - titulo: Adelanto por desmembramiento por accidente
+    descripcion: Se refiere a la pérdida total y permanente de un órgano o miembro.
+    definiciones:
+      - termino: Pérdida de Mano
+        detalle: Separación completa a nivel o sobre la articulación de la muñeca.
+      - termino: Pérdida de Pie
+        detalle: Separación total a nivel o sobre la articulación del tobillo.
+      - termino: Pérdida de la Visión
+        detalle: Pérdida total e irreversible de la vista en ambos ojos.
+      - termino: Anquilosis
+        detalle: Limitación o pérdida total del movimiento en una articulación movible.
+      - termino: Pérdida de Dedo
+        detalle: Separación total y absoluta de un dedo a nivel o sobre la segunda falange.
+    tabla_desmembramiento:
+      - condicion: Pérdida total de 1 mano o de 1 pie
+        pago: 60% de la suma asegurada
+      - condicion: Sordera total e incurable de los 2 oídos
+        pago: 50% de la suma asegurada
+      - condicion: Pérdida total de 1 ojo o de su visión
+        pago: 50% de la suma asegurada
+      - condicion: Ablación de la mandíbula inferior
+        pago: 50% de la suma asegurada
+      - condicion: Anquilosis del hombro en posición no funcional
+        pago: 30% de la suma asegurada
+      - condicion: Anquilosis de la cadera en posición no funcional
+        pago: 30% de la suma asegurada
+      - condicion: Amputación parcial de 1 pie, por detrás de la articulación metatarso falángica
+        pago: 30% de la suma asegurada
+      - condicion: Anquilosis del codo en posición no funcional
+        pago: 25% de la suma asegurada
+      - condicion: Anquilosis de la rodilla en posición no funcional
+        pago: 25% de la suma asegurada
+      - condicion: Pérdida total del pulgar o del dedo gordo del pie
+        pago: 25% de la suma asegurada
+      - condicion: Sordera completa de 1 oído
+        pago: 20% de la suma asegurada
+      - condicion: Pérdida del dedo índice
+        pago: 10% de la suma asegurada
+      - condicion: Pérdida total de 1 dedo adicional de la mano
+        pago: 5% de la suma asegurada
+  - titulo: Homicidio Culposo o Doloso
+    descripcion: Cobertura en caso de fallecimiento debido a homicidio culposo o doloso.
+
+extension_cobertura:
+  - Asfixia e Intoxicación
+  - Envenenamiento
+  - Mordeduras y Picaduras
+  - Carbunco y Tétanos
+  - Infecciones Microbianas
+
+exclusiones: La póliza no cubre lesiones por ataques cardíacos, epilepsia, trastornos mentales, desvanecimientos, insolación, y exposición a temperaturas extremas, salvo que sean consecuencia directa de un accidente.
+
+asistencia:
+  servicio_exequial_nacional:
+    descripcion: Brinda respaldo económico y logístico para cubrir los gastos funerarios del asegurado.
+    servicios:
+      - Asesoría y gestión de trámites legales.
+      - Traslados a nivel nacional.
+      - Servicio de tanatopraxia.
+      - Cofre metálico o urna metálica.
+      - Decoración de iglesia o sala de velación.
+      - Celebración del servicio religioso.
+      - Uso de salas de velación hasta por 24 horas.
+      - Entrega de un libro de asistencia.
+      - Espacio en arriendo por 3 años en cementerios municipales o servicio de cremación.
+    exclusiones: No cubre gastos derivados de catástrofes naturales, guerra, terrorismo, motín, huelga o asonada.
+    periodo_carencia: 90 días después de iniciada la póliza (no aplica en caso de fallecimiento por accidente).
+
+planes:
+  - opcion: 1
+    exclusivo_para: jubilados, policías y guardias de seguridad
+    detalles:
+      muerte_accidental: B/.25,000.00
+      adelanto_desmembramiento: Según la tabla de desmembramiento
+      adelanto_itp: Incluido
+      homicidio_culposo_doloso: Incluido
+  - opcion: 2
+    detalles:
+      muerte_accidental: B/.50,000.00
+      adelanto_desmembramiento: Según la tabla de desmembramiento
+      adelanto_itp: Incluido
+      homicidio_culposo_doloso: Incluido
+  - opcion: 3
+    exclusivo_para: jubilados, policías y guardias de seguridad
+    detalles:
+      muerte_accidental: B/.75,000.00
+      adelanto_desmembramiento: Según la tabla de desmembramiento
+      adelanto_itp: Incluido
+      homicidio_culposo_doloso: Incluido

@@ -1,0 +1,78 @@
+nombre_producto: Multiprotección Hogar Multianual
+fecha_creacion: 2025-09-04
+descripcion: La solución integral para la protección del hogar de tus clientes. Brinda a tus clientes una solución completa para proteger su hogar y sus pertenencias. El Seguro de Multiprotección Hogar es una póliza que brinda cobertura amplia y tranquilidad en diversas situaciones que podrían afectar el hogar y el bienestar de tus clientes.
+
+caracteristicas:
+  - vigencia: Sujeta a la duración del crédito, con opciones de 1, 2, 3, 4, 5, 6 años.
+  - personas_cubiertas:
+    - Titular asegurado
+    - Cónyuge
+    - Hijos
+    - Empleados domésticos
+    - Familiares convivientes
+
+coberturas:
+  - Incendio o Impacto de Rayo
+  - Daño directo por Vendaval, Huracán, Tornado, Tromba, Granizo
+  - Terremoto, Temblor, Erupción Volcánica
+  - Pérdida o Daños directos por Humo
+  - Daños indirectos por Rayo
+  - Daños directos por Inundación o Desbordamiento del Mar
+  - Daños por Omisión del Cierre de Llaves o Grifos de Agua
+  - Daños por Goteo o Filtración
+  - Daños por Humo Ampliado
+  - Daños a las Instalaciones Eléctricas
+  - Extensión Eléctrica para Maquinaria y Aparatos Eléctricos
+  - Bienes Refrigerados
+  - Estructuras Auxiliares
+  - Robo con forzamiento a Contenido
+  - Asalto dentro de la Residencia
+  - Asalto fuera de la Residencia
+  - Daños al inmueble por Robo con forzamiento
+  - Fidelidad de Empleados Domésticos
+  - Inhabilitación de la Vivienda
+  - Equipo Electrónico
+  - Responsabilidad Civil Familiar
+
+asistencias:
+  - tipo: Asistencia en Plomería, Cristalería, Cerrajería y Electricidad
+    descripcion: Ofrecemos servicios de asistencia inmediata para resolver problemas de plomería, cerrajería, reparación de cristales y fallos eléctricos.
+  - tipo: Emergencias Médicas
+    descripcion: Proveemos asistencia médica de emergencia, incluyendo la coordinación de médicos y/o ambulancias.
+
+exclusiones_generales:
+  - Riesgos Atómicos y Bélicos
+  - Vehículos
+  - Fraude y Crimen
+  - Confiscación y Requisición
+  - Errores de Diseño y Polución
+exclusiones_especificas:
+  - tipo: Incendio
+    detalle: Excluye daños por errores de diseño y responsabilidad civil de terceros.
+  - tipo: Responsabilidad Civil
+    detalle: No cubre responsabilidades derivadas de contratos, uso de vehículos, actos profesionales o contaminación.
+  - tipo: Equipos Electrónicos
+    detalle: Excluye daños por hurto, defectos preexistentes, y desgaste.
+
+medidas_seguridad:
+  - tipo: Casas
+    requisito: Todas las ventanas y puertas deben contar con verjas y puertas de hierro.
+  - tipo: Apartamentos
+    requisito: Si el apartamento no cuenta con guardia de seguridad y está en el primer o segundo piso, debe instalar verjas y puertas de hierro.
+  - nota_importante: No se requieren estas medidas si la vivienda está ubicada en las provincias de Coclé, Herrera, Los Santos, Veraguas y Chiriquí, con la excepción de Aguadulce y David.
+
+objetos_no_cubiertos:
+  - Automóviles, motos y vehículos motorizados
+  - Animales
+  - Libros de comercio y registros
+  - Planos o dibujos
+  - Armas de fuego
+  - Antenas de TV o radio
+
+planes:
+  - opcion: 1
+    suma_asegurada: B/.22,500.00
+  - opcion: 2
+    suma_asegurada: B/.15,000.00
+  - opcion: 3
+    suma_asegurada: B/.10,000.00
